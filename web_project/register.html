@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+
+      <form
+        action="register.php"
+        method="POST"
+        onsubmit="return validateRegister();"
+      >
+        <div class="row">
+          <div class="col">
+            <label>First Name</label>
+            <input type="text" id="fname" name="fname" />
+          </div>
+
+          <div class="col">
+            <label>Last Name</label>
+            <input type="text" name="lname" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label>Department</label>
+            <select name="dept">
+              <option>Computer Science</option>
+              <option>IT</option>
+            </select>
+          </div>
+
+          <div class="col">
+            <label>Others</label>
+            <textarea name="others"></textarea>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label>Gender</label><br />
+            <input type="radio" name="gender" value="Male" /> Male<br />
+            <input type="radio" name="gender" value="Female" /> Female<br />
+            <input type="radio" name="gender" value="Other" /> Other
+          </div>
+
+          <div class="col">
+            <label>Hobbies</label><br />
+            <input type="checkbox" name="hobby[]" value="Reading" />
+            Reading<br />
+            <input type="checkbox" name="hobby[]" value="Sports" /> Sports<br />
+            <input type="checkbox" name="hobby[]" value="Music" /> Music<br />
+            <input type="checkbox" name="hobby[]" value="Travel" /> Travel
+          </div>
+        </div>
+
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Username"
+        />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Password"
+        />
+
+        <div class="buttons">
+          <button class="btn blue">Register</button>
+          <button type="reset" class="btn red">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
